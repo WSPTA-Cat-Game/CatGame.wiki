@@ -4,6 +4,7 @@
 * Think of mechanics and puzzle elements for use within layer 1
 * Decide on the special cat feature
 * Decide on the main character's cat feature
+* Decide on how items will be represented on the character
 
 
 # 11/19/2022
