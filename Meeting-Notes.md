@@ -1,6 +1,7 @@
 # 11/25/2022
 
 ## Agenda
+* Think of mechanics and puzzle elements for use within layer 1
 * Decide on the special cat feature
 * Decide on the main character's cat feature
 
