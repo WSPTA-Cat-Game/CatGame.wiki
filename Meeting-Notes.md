@@ -22,6 +22,11 @@
 * Mysterious rather than cutesy
   * Fantasy mix
 
+## Abilities
+* Turn into cat
+* Claws for wall hanging (make level design much more vertical)
+* Night vision?
+
 ## MC
 * Masked
   * Silent protagonist, no gender
