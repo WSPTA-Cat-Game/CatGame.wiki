@@ -6,6 +6,35 @@
 * Decide on the main character's cat feature
 * Decide on how items will be represented on the character
 
+## Action Items
+* Sort out the Pinterest board - Regina
+* 
+
+## Layer 1
+* Grey cave house vibe
+* Light shining from holes in the wall of the pit
+* Forage taking over the houses and stuff
+
+## Art Style
+* Pixel or 2d art?
+  * 2d art would take too long
+  * Pixel with mix of 2d (if time allows)
+* Mysterious rather than cutesy
+  * Fantasy mix
+
+## MC
+* Masked
+  * Silent protagonist, no gender
+* Caped
+
+## Murals
+* Decide later whether we want to have murals or to tell story through environment only.
+
+## Special cat
+* Bingus cats
+
+## Dog easter egg :D
+* Just a random dog somewhere
 
 # 11/19/2022
 
