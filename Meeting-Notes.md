@@ -14,7 +14,7 @@
 * Continue working on music - David
 * uhhh chill or something idk - Kyler
 
-## Layer 1
+## Layer 1 Art
 * Grey cave house vibe
 * Light shining from holes in the wall of the pit
 * Forage taking over the houses and stuff
@@ -27,20 +27,22 @@
   * Fantasy mix
 
 ## Abilities
-* Turn into cat
-* Claws for wall hanging (make level design much more vertical)
-* Night vision?
+* Layer 1: Turn into cat
+* Layer 2: Claws for wall hanging (make level design much more vertical) ?
+* Layer 3: Night vision?
 
 ## MC
 * Masked
-  * Silent protagonist, no gender
+  * Silent protagonist
+* No gender
 * Caped
 
 ## Murals
 * Decide later whether we want to have murals or to tell story through environment only.
 
-## Special cat
-* Bingus cats
+## What will the special cat look like?
+* Bingus cats?
+* Cats with a third eye would be kinda random and unexplained
 
 ## Dog easter egg :D
 * Just a random dog somewhere
