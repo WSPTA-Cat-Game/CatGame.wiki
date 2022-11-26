@@ -8,7 +8,11 @@
 
 ## Action Items
 * Sort out the Pinterest board - Regina
-* 
+* Work on MC design - Regina
+* Start designing layer 1 - Diana
+* Work on cat -> human and vice verca transitions - Michael
+* Continue working on music - David
+* uhhh chill or something idk - Kyler
 
 ## Layer 1
 * Grey cave house vibe
