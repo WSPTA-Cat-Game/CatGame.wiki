@@ -1,3 +1,44 @@
+# 12/2/2022
+
+## Agenda
+* Go over action items
+
+## Action Items
+* Create something cohesive of layer 1 with foreground bg and other stuff like that
+* Get level design done with tiles
+* Cat MC design - Regina
+* MC cat animations
+  * Jump
+  * Run
+  * Wall hang
+  * Wall jump
+* MC human animations
+  * Jump
+  * Run
+  * Picking stuff up
+  * Holding things
+* Different orientation tiles
+
+## New Song Draft
+* New one might be layer 1
+* Old one will probably be layer 2
+
+## Sound effects
+* Will be 8 bit to be more cutesy
+* Make the track 8 bit too
+
+## MC
+* Design is finished
+* Cape color might change
+
+## Layer 1 Design
+* Some tiles are finished
+  * Rock with grass on top
+  * Dirt with grass on top
+* Actual layer design also finished (in terms of gameplay)
+* Background design is finished too
+
+
 # 11/25/2022
 
 ## Agenda
@@ -10,7 +51,7 @@
 * Sort out the Pinterest board - Regina
 * Work on MC design - Regina
 * Start designing layer 1 - Diana
-* Work on cat -> human and vice verca transitions - Michael
+* Work on cat -> human and vice versa transitions - Michael
 * Continue working on music - David
 * uhhh chill or something idk - Kyler
 
