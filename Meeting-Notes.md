@@ -4,6 +4,34 @@
 * Go over action items
 * Level creator!
 
+## Action Items
+* Fix level editor - Kyler
+* Figure out new artist - Regina
+* Get layer 1 concept fully finished - Diane and Regina
+* Continue to work on level design and music - David
+
+## Level creator
+* still has some bugs, will fix
+
+## Art
+* Current background has a beginning part, middle and end part
+  * Middle part will be repeated/made so it can be repeated and well
+* Main art will be sort of Sky: Children of the Light themed
+
+## Music
+* Michael working on opening and layer 3
+  * working on them at the same time for like motif stuff
+* Also working on layer 1
+
+## Character abilities
+* Night vision with POV (mentioned earlier in the notes) (second layer?)
+* As a cat, player has cat to do something that causes corruption to react (third layer?)
+  * Tentacle in ground that would be like the red and blue blocks in super mario (where one is always out, and one is always in)
+* Hairball in cat form that shoots to like push a button or something (possible redundant?)
+* Cat can mutate or something to show eldritch influence (maybe)
+  * Can go through areas they cant go through before
+  * Increased movement?
+
 # 12/2/2022
 
 ## Agenda
