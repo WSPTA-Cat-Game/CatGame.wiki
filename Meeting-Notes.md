@@ -6,6 +6,29 @@
 * Check in
 * Talk about workload 
 
+## Meetings notes
+* Now in Google docs
+
+## Art
+* Decided on blue background
+* Kept rendering
+* Dividing into sections
+* Workload divvied in project
+* Terminology
+  * Foreground is non asset foreground elements
+  * Foreground assets are the tiles, detail stuff, etc.
+  * Midground are layers in between the foreground 
+  * Background is the back most layer
+
+## Programming
+* Nothing
+
+## Sound
+* Finished 2-3 pieces of music (all in wiki)
+  * Next layer 1 theme
+  * Title
+  * Layer 3 theme
+
 # 12/9/2022
 
 ## Agenda
