@@ -1,3 +1,11 @@
+# 12/16/2022
+
+## Agenda
+* New member!
+* Meeting notes location
+* Check in
+* Talk about workload 
+
 # 12/9/2022
 
 ## Agenda
