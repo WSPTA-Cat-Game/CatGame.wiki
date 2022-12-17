@@ -20,6 +20,10 @@
   * Midground are layers in between the foreground 
   * Background is the back most layer
 
+## Cat Design
+* Bingus
+* Dream cat?
+
 ## Programming
 * Nothing
 
