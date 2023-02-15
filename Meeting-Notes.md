@@ -1,3 +1,6 @@
+# Notice:
+Meetings notes have been shifted to a folder in the Google Drive.
+
 # 12/16/2022
 
 ## Agenda
