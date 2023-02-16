@@ -5,7 +5,7 @@ This wiki is more so documentation to make sure all developers are on the same p
 Anything marked with (?) is undecided.
 
 # Resources
-All WIP stuff will be on [this Google Drive](https://drive.google.com/drive/folders/1-lmfdw5yXc52gXkjNMIDhGgyKe_s5F8f?usp=share_link).
+All WIP stuff as well as screenshots and videos will be on [this Google Drive](https://drive.google.com/drive/folders/1-lmfdw5yXc52gXkjNMIDhGgyKe_s5F8f?usp=share_link).
 
 
 [Pinterest board](https://www.pinterest.com/reginalin2005/cat-game/) for inspiration and stuff.
